@@ -1,0 +1,22 @@
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Mulish, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1c2a36;
+    background-color: #f4f7fa;
+}
+
+
+h1,
+h2,
+h3 {
+    font-family: Quicksand, Arial, sans-serif;
+    color: #1f5f8b;
+}
